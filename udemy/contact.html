@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact page</title>
+    <link rel="stylesheet" href="contact.css">
+    <script src="main.js"></script>
+    <script src="main2.js"></script>
+</head>
+
+<body>
+
+    <nav id="nav">
+        <i>Foodieland<span class="orange-text">.</span></i>
+        <button class="hamburger" id="hamburgerBtn" aria-label="منو">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul id="nav-bar">
+            <li class="nav-item" onclick=home()>Home</li>
+            <li class="nav-item" onclick=recipes()>Recipes</li>
+            <li class="nav-item" onclick=blogList()>Blog</li>
+            <li class="nav-item" onclick=contact()>Contact</li>
+            <li class="nav-item" onclick=aboutUs()>About us</li>
+        </ul>
+        <div class="media">
+            <a class="media-link" href=""><img src="img3/001-facebook.svg" /></a>
+            <a class="media-link" href=""><img src="img3/003-twitter.svg" /></a>
+            <a class="media-link" href=""><img src="img3/004-instagram.svg" /></a>
+        </div>
+    </nav>
+
+    <hr>
+    <main>
+       
+        <article id="contact-us">
+            <header id="contact-header">
+                <h1>Contact us</h1>
+            </header>
+            <section id="form-and-img">
+                <img src="img4/Group 13936.svg" alt="">
+                <form action="https://foodieland-oq9b.onrender.com/api/contact" method="POST" id="contact-form">
+                    <div id="first-four">
+                        <div>
+                            <label for="name">NAME</label>
+                            <br>
+                            <input type="text" name="name" placeholder="Enter your name..." class="contact-input">
+                        </div>
+                        <div id="form-email">
+                            <label for="email" >EMAIL ADDRESS</label>
+                            <br>
+                            <input type="email" name="email" placeholder="Your email address..." class="contact-input">
+                        </div>
+                        <div>
+                            <label for="subject">SUBJECT</label>
+                            <br>
+                            <input type="text" name="subject" placeholder="Enter subject..." class="contact-input">
+                        </div>
+                        <div id="form-enquiry">
+                            <label for="name" >ENQUIRY TYPE</label>
+                            <br>
+                            <select name="enquiry" placeholder="Enter your name..." class="contact-input">
+                                <option>Advertising</option>
+                            </select> 
+                        </div>
+                        <label for="message">MESSAGES</label>
+                        <br>
+                        <textarea name="message" placeholder="Enter your messages..." class="contact-input"></textarea>
+                        <br>
+                        <button type="submit" id="submit">submit</button>
+                    </div>
+                </form>
+            </section>
+            
+        </article>
+
+        <br><br><br><br>
+        <article class="sub">
+            <div class="sub-header">
+                <h1>Deliciousness to your inbox</h1>
+                <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor<br> incididunt ut labore
+                    et dolore
+                    magna
+                    aliqut enim ad minim</p>
+                <form id="email-wrapper" method="POST" action=" https://foodieland-oq9b.onrender.com/api/subscribe">
+                    <input id="email-box" type="email" name='email' placeholder="Your email address...">
+                    <button id="subscribe-button">Subscribe</button>
+                </form>
+                <div class="salad-and-bowl">
+                    <img src="img3/kisspng-salad-salad-fresh-food-healthylife-vegetables-vegetarian-5d42e3a7cb8543 1.png"
+                        alt="">
+                    <img src="img3/Photo.png" alt="">
+                </div>
+            </div>
+        </article>
+        <br><br><br><br>
+        <section id="suggestions-box">
+            <header id="suggestions-header">
+                <h3>
+                    You may like this recipes too
+                </h3>
+            </header>
+            <br><br><br>
+            <section id="suggestions-layout">
+                <section class="suggestion">
+                    <img src="img3/Mask Group (9).png" alt="">
+                    <h4>Mixed Tropical Fruit Salad with <br>Superfood Boosts</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Healthy</small>
+                    </div>
+                    <img src="img3/Group 852.svg" class="like" alt="">
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (10).png" alt="">
+                    <h4>Big and Juicy Wagyu Beef <br> Cheeseburger</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Western</small>
+                    </div>
+                    <img src="img3/Group 852 (1).svg" class="like" alt="">
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (11).png" alt="">
+                    <h4>Healty Japanese Fried Rice with <br> Asparagus</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Healthy</small>
+                    </div>
+                    <img src="img3/Group 852.svg" class="like" alt="">
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (12).png" alt="">
+                    <h4>Casectioniflower Walnut Vegetarian Taco Meat</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Eastern</small>
+                    </div>
+                    <img src="img3/Group 852 (1).svg" class="like" alt="">
+                </section>
+            </section>
+            <div class="carousel-controls">
+                <button class="carousel-btn prev-btn" id="prevBtn">‹</button>
+                <button class="carousel-btn next-btn" id="nextBtn">›</button>
+            </div>
+
+            <div class="carousel-dots" id="carouselDots"></div>
+        </section>
+    </main>
+
+    <br><br><br><br><br><br><br>
+    <footer id="footer">
+        <div>
+            <div style="margin-left:50px; font-size: 18px; font-family: 'BlackFont';">
+                <i>Foodieland<span class="orange-text">.</span></i>
+            </div>
+            <ul id="footer-list">
+                <li class="list-item" onclick=recipes()>Recipes</li>
+                <li class="list-item" onclick=blogList()>Blog</li>
+                <li class="list-item" onclick=contact()>Contact</li>
+                <li class="list-item" onclick=aboutUs()>About us</li>
+            </ul>
+        </div>
+        <p class="par" style="margin-left: 50px;">Lorem ipsum dolor sit amet, consectetuipisicing elit,</p>
+        <hr>
+        <section class="footer-end">
+            <div style="visibility: hidden;"></div>
+            <p id="webflow">&copy;2020 Flowerbase.Powered by <span class="orange-text">Webflow</span></p>
+            <div id="footer-media">
+                <a class="link" href=""><img src="img3/001-facebook.svg" alt=""></a>
+                <a class="link" href=""><img src="img3/003-twitter.svg" alt=""></a>
+                <a class="link" href=""><img src="img3/004-instagram.svg" alt=""></a>
+
+            </div>
+
+        </section>
+
+    </footer>
+
+</body>
+
+
+</html>

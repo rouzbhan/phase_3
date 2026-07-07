@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        @font-face {
+            font-family: 'BlackFont';
+            src: url('fonts/Inter_18pt-Black.ttf') format('truetype');
+        }
+
+        @font-face {
+            font-family: 'BoldFont';
+            src: url('fonts/Inter_18pt-Bold.ttf') format('truetype');
+        }
+        @font-face {
+            font-family: 'RegularFont';
+            src: url('fonts/Inter_18pt-Regular.ttf') format('truetype');
+        }
+
+        @font-face {
+            font-family: 'SemiBoldFont';
+            src: url('fonts/Inter_18pt-SemiBold.ttf') format('truetype');
+        }
+        .dot{
+            color:orange;
+        }
+        p, small{
+            font-family: 'RegularFont';
+
+        }
+        p{
+            opacity: 0.6;
+        }
+        h1{
+            font-family: 'BoldFont';
+        }
+        h3, h4{
+            font-family: 'SemiBoldFont';
+        }
+        hr{
+            opacity:0.7;
+        }
+         .orange-text {
+            color: orange;
+        }
+
+        .nav-item:hover{
+            cursor: pointer;
+        }
+        .list-item:hover{
+            cursor: pointer;
+        }
+
+       #nav {
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+        }
+
+        #nav i {
+            margin-top: 15px;
+            margin-left: 50px;
+            font-size: 18px;
+            font-family: 'BlackFont';
+        }
+
+        #nav-bar {
+            margin-left: 50px;
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-item{
+            margin-right: 43px;
+            font-family: 'RegularFont';
+        }
+
+
+        .media {
+            margin-top: 5px;
+        }
+
+        .media-link {
+            margin-right: 25px;
+        }
+
+        #recipe-bar{
+            display: flex !important;
+            overflow-x:hidden;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+        }
+        #spicy{
+            display: flex;
+            justify-content: flex-start;
+            position: relative;
+            margin-left:50px;
+            margin-top:100px;
+            height: 530px;
+            
+        }
+        #spicy > *{
+            margin : 0 !important;
+            padding: 0 !important;
+        }
+        #spicy-header{
+            margin-top:100px;
+            margin-right: 30px;
+            background-color:rgb(215, 241, 252) ;
+            width: 500px;
+            border:none;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+
+        }
+        #spicy-header h1{
+             margin-top: 100px;
+             margin-left:30px;
+             font-size: 50px;
+        }
+        #spicy-header p{
+            margin-left:30px;
+        }
+        .hot{
+            display: flex;
+            position: absolute;
+            background-color: white;
+            border:none;
+            border-radius: 30px;
+            width: 150px;
+            top : 210px;
+            left:140px;
+            height: 40px;
+            padding-right: 20px;
+
+        }
+        .hot img{
+            width : 30px;
+            margin-left : 25px;
+        }
+        .hot p{
+            margin-top : 13px;
+        }
+        .time {
+            display: flex;
+            position: absolute;
+            margin-top : 0 !important;
+            top : 520px;
+            left : 130px;
+            height: 40px;
+            width:130px;
+            border:none;
+            border-radius : 30px;
+            background-color: rgb(205, 224, 223);
+            padding-right: 10px;
+
+        }
+        .time img{
+            width:25px;
+            margin-top:0px;
+            margin-left : 10px;
+        }
+        .time p{
+            margin-top : 10px;
+        }
+        
+        .type{
+            display: flex;
+            position: absolute;
+            margin-top : 0 !important;
+            top : 520px;
+            left : 280px;
+            height: 40px;
+            width:130px;
+            border:none;
+            border-radius : 30px;
+            background-color: rgb(205, 224, 223);
+        }
+        .type img{
+            margin-top : 1px;
+            width: 25px;
+            margin-left : 10px;
+        }
+        .type p{
+            margin-top : 12px;
+            margin-left : 10px;
+        }   
+        .chef-info{
+            display: flex;
+            position:absolute;
+            top:620px;
+            left : 140px;
+        }
+        .chef-info img{
+            width: 40px;
+            margin-top: -20px;
+        }
+        .chef-info div{
+            margin-left: 10px;
+        }
+        .chef-info b{
+            font-size: 15px;
+            margin-top:10px !important;
+        }
+        .chef-info p{
+            margin-top : 5px;
+            font-size : 13px;
+            opacity: 0.6;
+        }
+        .author-name{
+            font-family: 'BoldFont';
+        }
+        .badge {
+            width:120px;
+            position: absolute;
+            top : 200px;
+            left : 560px;
+        }
+        .view-more{
+            position:absolute;
+            display: flex;
+            background-color: black;
+            border:none;
+            border-radius : 10px;
+            color:white;
+            width: 150px;
+            height: 50px;
+            top:-5px;
+            left:280px;
+            padding-top: 10px;
+
+        }
+        .view-more img{
+            margin-top : -10px;
+            width : 20px;
+            margin-left: 15px;
+        
+        }
+        .view-more p{
+            margin-top: 6px;
+            margin-left: 15px;
+        }
+
+        #right{
+            
+            flex-shrink: 0;
+            display: flex;
+            justify-content: flex-start;
+            position: relative;
+            margin-left:50px;
+            margin-top:120px;
+            height: 500px;
+            
+        }
+        #right > *{
+            margin : 0 !important;
+            padding: 0 !important;
+        }
+        #right-header{
+            margin-top:100px;
+            margin-right: 30px;
+            background-color:rgb(215, 241, 252) ;
+            width: 500px;
+            border:none;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+
+        }
+        #right-header h1{
+             margin-top: 100px;
+             margin-left:30px;
+             font-size: 50px;
+        }
+        #right-header p{
+            margin-left:30px;
+        }
+        #left{
+            
+            flex-shrink: 0;
+            display: flex;
+            justify-content: flex-start;
+            position: relative;
+            margin-left:-28rem;
+            margin-top:120px;
+            height: 490px;
+            margin-right: 0 !important;
+            
+        }
+        #left > *{
+            margin : 0 !important;
+            padding: 0 !important;
+        }
+        #left-header{
+            background-color:rgb(215, 241, 252) ;
+            width: 500px;
+            border:none;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+            border-top-right-radius: 50px;
+            border-bottom-right-radius: 50px;
+
+        }
+        
+        .spinner-overlay {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            gap: 20px;
+            background: #faf8f6;
+            border-radius: 32px;
+        }
+        .spinner-overlay.active {
+            display: flex;
+        }
+        .spinner {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 5px solid #e6e0d8;
+            border-top-color: #f4a261;
+            animation: spin 0.9s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .spinner-text {
+            color: #5a4e44;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            font-size: 1rem;
+        }
+
+        /* Error Message */
+        .error-message {
+            background: #fee9e6;
+            color: #a53f3a;
+            padding: 16px 24px;
+            border-radius: 60px;
+            font-weight: 500;
+            text-align: center;
+            margin: 20px 0;
+            border: 1px solid #f5cdc5;
+            display: none;
+        }
+        .error-message.show {
+            display: block;
+        }
+
+        /* Hide article by default */
+        #categories-article {
+            display: none;
+        }
+        #categories-article.active {
+            display: block;
+        }
+
+        /* Categories styling - preserved from original */
+        #category-header{
+            display: flex;
+            justify-content: space-between;
+            
+        }
+        #category-header h1{
+            margin-left : 70px;
+            font-size: 50px;
+            margin-top: 0px;
+        }
+        #category-header button{
+            border : none;
+            background-color: rgb(222, 243, 251);
+            margin-right: 50px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-style: bold;
+            height: 40px;
+            width: 150px;
+        }
+        #categories{
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        #categories button{
+            margin-left:40px;
+            height: 190px;
+            width: 140px;
+            border : none;
+            border-radius : 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        #categories img{
+            width:80px;
+            margin-bottom: 10px;
+        }
+        #categories button span {
+            display: block;
+            margin-top: 5px;
+        }
+        #categories button br {
+            display: none;
+        }
+        
+        #category1{
+            background:linear-gradient(to bottom, white, whitesmoke);
+        }
+         #category2{
+            position:relative;
+            margin-bottom: 50px;
+            background:linear-gradient(to bottom, white, rgb(219, 250, 228));
+            height: 190px !important;
+        }
+        #category2 img{
+            width: 100px;
+            height: 100px;
+            top:-30px;
+            right:10px;
+            position : absolute;
+        }
+        #category2 span {
+            margin-top: 50px;
+        }
+         #category3{
+            background:linear-gradient(to bottom,white, rgb(251, 228, 228));
+        }
+        #category4{
+            background:linear-gradient(to bottom,white, rgb(252, 243, 220));
+        }
+        #category5{
+            background:linear-gradient(to bottom,white, whitesmoke);
+        }
+        #category6{
+            background:linear-gradient(to bottom,white, whitesmoke);
+        }
+        #recipe-header-wrapper{
+            text-align: center;
+
+        }
+        .headers h1{
+            font-size: 40px;
+        }
+        .headers p{
+            opacity: 0.6;
+        }
+        #simple-recipes{
+            display: grid;
+            grid-template-columns:repeat(3, 1fr) ;
+            grid-template-rows: repeat(3,auto);
+            gap : 50px !important;
+        }
+        .simple-recipe{
+            position: relative;
+            margin-left : 0px;
+            margin-left: 20px;
+            border:none;
+            border-radius:30px;
+            width: 340px;
+            height: 340px;
+            background : linear-gradient(to bottom, white, rgb(215, 241, 252));
+        }
+        
+        .simple-recipe:hover{
+            cursor: pointer;
+        }
+
+
+        .simple-recipe h3{
+            margin-left:20px;
+        }
+        .simple-recipe-img{
+            margin-left:20px;
+            
+        }
+        .simple-recipe img:nth-child(odd){
+            width: 300px;
+        }
+        .simple-recipe-info {
+            display: flex;
+        }
+        .simple-recipe-info-text{
+            margin-left:10px;
+            margin-top:5px;
+        }
+        .simple-recipe-info img{
+            width: 25px !important;
+        }
+        .like{
+            position: absolute;
+            left:240px;
+            top:10px;
+            width: 40px;
+
+        }
+        #chef-box{
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+        }
+        #meat{
+            position:absolute;
+            left:730px;
+            top:100px;
+        }
+        #lettuce{
+            position:absolute;
+            top:150px;
+            right: 50px;
+        }
+        #chef-header{
+            margin-top:180px;
+            margin-left:70px;
+        }
+        #chef-header p{
+            opacity:0.6;
+        }
+        #chef-header h1{
+            font-size:35px;
+        }
+       
+        #chef-header button{
+            border:none;
+            border-radius: 10px;
+            color: white;
+            background-color: black;
+            width: 140px;
+            height: 50px;
+        }
+        #chef {
+            margin-right: 270px;
+        }
+        #chef-img{
+            width:550px;
+            margin-right: -220px;
+            background: linear-gradient(to bottom, white, rgb(225, 243, 250));
+            border:none;
+            border-radius: 30px;
+        }
+        #insta-box{
+            text-align: center;
+            height: 750px;
+            background: linear-gradient(to bottom, white, rgb(225, 243, 250));
+        }
+        #insta-header{
+            text-align: center;
+            
+        }
+        #insta-header h1{
+            font-size: 40px;
+        }
+        #insta-header p{
+            opacity : 0.6;
+        }
+        
+        .post{
+            width: 240px;
+            margin-left: 30px;
+        }
+        #insta-button{
+            color:white;
+            background-color: black;
+            border:none;
+            border-radius: 15px;
+            margin-top: 70px;
+            text-align: center;
+            position: relative;
+            width:190px;
+            height: 50px;
+        }
+        #insta-icon{
+            position:absolute;
+            top:13px;
+            right: 10px;
+        }
+
+        #suggestions-header{
+            display: flex;
+            justify-content: space-between;
+        }
+        #suggestions-header h1{
+            margin-left:60px;
+            font-size: 40px;
+            margin-top:-2px;
+        }
+        #suggestions-header p{
+            margin-right: 50px;
+            opacity: 0.6;
+            margin-top: 30px;
+        }
+        #suggestion-layout{
+            margin-left: 50px ;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, auto);
+            gap : 20px;
+        }
+        .suggestion{
+            position:relative;
+        }
+        .suggestion:hover{
+            cursor: pointer;
+        }
+        .suggestion img{
+            width: 260px;
+            
+    
+        }
+        .suggestion-like{
+            position:absolute;
+            width: 40px !important;
+            top:10px;
+            right: 40px;
+
+        }
+        .suggestion-info {
+            display: flex;
+        }
+        
+        .suggestion-info-text{
+            margin-left:10px;
+            margin-top:5px;
+        }
+
+        .suggestion-info img{
+            width: 25px;
+        }
+        .sub {
+            position: relative;
+            background-color: rgb(222, 243, 251);
+            margin: auto;
+            border-radius: 45px;
+            width: 1000px;
+            height: 365px;
+            overflow: hidden;
+
+        }
+
+        .sub-header {
+            background: none;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .sub-header h1 {
+            font-size: 40px;
+        }
+
+        #email-wrapper {
+            z-index: 1;
+            position: absolute;
+            text-align: center;
+            top: 200px;
+            right: 325px;
+            border : 1px solid transparent;
+            padding-left: 10px;
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+
+        }
+
+        #email-box {
+        
+            border :none;
+            border: transparent;
+            height: 50px;
+            width: 355px;
+            border-top-color: gray;
+            border-bottom-color: gray;
+        }
+
+        #subscribe-button {
+            position: absolute;
+            right: 325px;
+            top: 3px;
+            right: 9px;
+            height: 45px;
+            width: 120px;
+            border-radius: 10px;
+            border: transparent;
+            color: white;
+            background-color: black;
+        }
+
+        .par {
+            opacity: 0.7;
+        }
+
+        #footer div {
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        #footer-list {
+            display: flex;
+            list-style: none;
+        }
+
+        .list-item{
+            margin-right: 43px;
+            font-family: 'RegularFont';
+
+        }
+
+        footer>p {
+            margin-top: -10px;
+        }
+
+        .footer-end {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #footer-media {
+            margin-top: 15px;
+        }
+
+        .link {
+            margin-right: 30px;
+        }
+
+        #webflow {
+            margin-left: 150px;
+        }
+
+        .salad-and-bowl {
+
+            display: flex;
+            position: relative;
+            justify-content: space-between;
+
+        }
+
+        .salad-and-bowl img {
+            width: 300px;
+        }
+
+        .salad-and-bowl img:nth-child(odd) {
+            margin-top: -200px;
+
+        }
+
+        .salad-and-bowl img:nth-child(even) {
+
+            height: 200px;
+            margin-top: -20px;
+        }
+        .spinner-overlay {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            gap: 20px;
+            background: #faf8f6;
+            border-radius: 32px;
+        }
+        .spinner-overlay.active {
+            display: flex;
+        }
+        .spinner {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 5px solid #e6e0d8;
+            border-top-color: #f4a261;
+            animation: spin 0.9s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .spinner-text {
+            color: #5a4e44;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            font-size: 1rem;
+        }
+
+        .error-message {
+            background: #fee9e6;
+            color: #a53f3a;
+            padding: 16px 24px;
+            border-radius: 60px;
+            font-weight: 500;
+            text-align: center;
+            margin: 20px 0;
+            border: 1px solid #f5cdc5;
+            display: none;
+        }
+        .error-message.show {
+            display: block;
+        }
+
+        #categories-article {
+            display: none;
+        }
+        #categories-article.active {
+            display: block;
+        }
+         .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            z-index: 100;
+        }
+        .hamburger span {
+            display: block;
+            width: 28px;
+            height: 3px;
+            background: #1e1e1e;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+        @media screen and (max-width: 768px) {
+            .hamburger {
+        position: absolute;
+        right: 25px;
+        margin-top: 12px;
+        margin-right: 0;
+        display: flex;
+        order: 2;
+    }
+
+    .hot{
+        top: 1000px;
+    }
+    #nav i {
+        order: 1;
+        margin-left: 0;
+    }
+
+    .media {
+        display: none !important;
+    }
+    hr{
+        width: 400px;
+    }
+    #nav-bar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #fff;
+        padding: 20px 0 10px;
+        gap: 14px;
+        border-top: 1px solid #eee;
+        margin-top: 12px;
+        text-align: right;
+        order: 3;
+        align-items: flex-end;
+    }
+
+    #nav-bar.active {
+        display: flex;
+    }
+    
+    .nav-item {
+        margin-right : 20px !important;
+        margin: 0;
+        padding: 8px 0;
+        width: 100%;
+        font-size: 18px;
+        text-align: right;
+        padding-right: 10px;
+        margin-right: 0;
+    }
+
+    #footer {
+        padding: 20px 16px;
+    }
+
+    #footer>div {
+        flex-direction: column;
+        align-items: right;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    #footer>div>div {
+        margin-left: 0 !important;
+        text-align: right;
+    }
+
+    #footer-list {
+        flex-direction: column;
+        align-items: right;
+        gap: 12px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .list-item {
+        margin-right: 0 !important;
+        font-size: 16px;
+        padding: 4px 0;
+    }
+
+    .par {
+        margin-left: 0 !important;
+        text-align: left;
+        margin-top: 0;
+        padding: 0 10px;
+    }
+
+    .footer-end {
+        flex-direction: column;
+        align-items: right;
+        gap: 15px;
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .footer-end>div:first-child {
+        display: none;
+    }
+
+    #webflow {
+        margin-left: 0 !important;
+        text-align: center;
+        font-size: 14px;
+        margin-left: 200px;
+    }
+
+    #footer-media {
+        margin-top: 0;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .link {
+        margin-right: 0 !important;
+    }
+
+    .link img {
+        width: 24px;
+        height: 24px;
+    }
+
+    #footer hr {
+        margin: 20px 0;
+        width: 680px;
+    }
+}
+    </style>
+    <script src="main.js"></script>
+    <script src="homePage.js"></script>
+</head>
+<body>
+    <nav id="nav">
+        <i>Foodieland<span class="orange-text">.</span></i>
+         <button class="hamburger" id="hamburgerBtn" aria-label="منو">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul id="nav-bar">
+            <li class="nav-item" onclick=home()>Home</li>
+            <li class="nav-item" onclick=recipes()>Recipes</li>
+            <li class="nav-item" onclick=blogList()>Blog</li>
+            <li class="nav-item" onclick=contact()>Contact</li>
+            <li class="nav-item" onclick=aboutUs()>About us</li>
+        </ul>
+        <div class="media">
+            <a class="media-link" href=""><img src="img3/001-facebook.svg" /></a>
+            <a class="media-link" href=""><img src="img3/003-twitter.svg" /></a>
+            <a class="media-link" href=""><img src="img3/004-instagram.svg" /></a>
+        </div>
+    </nav>
+    <hr>
+    <main>
+
+        <section id="recipe-bar">
+            <section id="left"><header id="left-header">
+                </header></section>
+            <section id="spicy">
+                <header id="spicy-header">
+                    <h1>Spicy delicious <br>chicken wings</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod<br>tempor incididunt ut labore et dolore magna aliqut enim ad minim </p>
+                </header>
+                <img src="img3/Mask Group.png" alt="">
+            </section>
+            <div class="hot"><img src="img3/image 14.svg" alt=""><p>&nbsp Hot Recipe</p></div>
+                <div class="time"><img src="img3/Timer.svg" alt=""><p>&nbsp 30 Minutes</p></div>
+                <div class="type"><img src="img3/ForkKnife.svg" alt=""><p>&nbsp Chicken</p></div>
+                <img class="badge" src="img3/Badge.png" alt="">
+                <div class="chef-info">
+                    <img src="img3/Ellipse 2.svg" alt="">
+                    <div>
+                        <small class="author-name">John Smith</small>
+                        <p>15 March 2022</p>
+                    </div>
+                    <button class="view-more" onclick=viewRecipes()>
+                    <p>View Recipes</p><img src="img3/PlayCircle.svg" alt="">
+                    </button>
+                </div>
+            
+        
+        <section id="right">
+            <header id="right-header">
+                </header>
+                <img src="img3/Mask Group.png" alt="">
+        </section>
+    </section>
+        <br><br><br><br><br><br>
+        <div id="spinnerOverlay" class="spinner-overlay active">
+        <div class="spinner"></div>
+        <span class="spinner-text">Loading...</span>
+        <span style="font-size:0.8rem; color:#9a8a7a;">Server may take up to 60 seconds to wake up</span>
+    </div>
+
+    <div id="errorBox" class="error-message"></div>
+            <article id="categories-article">
+        <header id="category-header">
+            <h1>Categories</h1>
+            <button>View All Categories</button>
+        </header>
+        <section id="categories">
+            
+            <button id="category1">
+                <img src="img3/image 25.png" alt="">
+                <br>
+                <br>
+                <br>
+                Breakfast
+            </button>
+            <button id="category2" style="height: 120px;">
+                <img src="img3/Group 879.png" alt="">
+                <br>
+                <br>
+                <br>
+                Vegan
+            </button>
+            <button id="category3">
+                <img src="img3/image 21.png" alt="">
+                <br>
+                <br>
+                <br>
+                Meat
+            </button>
+            <button id="category4">
+                <img src="img3/image 22.png" alt="">
+                <br>
+                <br>
+                <br>
+                Desert
+            </button>
+            <button id="category5">
+                <img src="img3/image 23.png" alt="">
+                <br>
+                <br><br>
+                Lunch
+            </button>
+            <button id="category6">
+                <img src="img3/image 24.png" alt="">
+                <br>
+                <br>
+                <br>
+                Chocolate
+            </button>
+
+        </section>
+    </article>
+
+        <br>
+        <article>
+            <header id="recipe-header-wrapper">
+                <h1>Simple and Tasty Recipes</h1>
+                <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut<br>
+labore et dolore magna aliqut enim ad minim</p>
+            </header>
+            <br><br><br>
+            <section id="simple-recipes">
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (1).png" alt="">
+                    <img class="like simple-recipe-img" src="img3/Group 852.svg" alt="">
+                    <h3>Big and Juicy Wagyu Beef <br> Cheesburger</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Snack</small>
+                    </div>
+                </section>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (2).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="like simple-recipe-img" alt="">
+                    <h3>Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Fish</small>
+                    </div>
+                </section>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (3).png" alt="">
+                    <img  src="img3/Group 852 (1).svg"  class="like simple-recipe-img" alt="">
+                    <h3>Strawberry Oatmeal Pancake with Honey Syrup</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg " alt="">
+                        <small class="simple-recipe-info-text">Breakfast</small>
+                    </div>
+                </section>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (4).png" alt="">
+                    <img  src="img3/Group 852.svg" class="like simple-recipe-img" alt="">
+                    <h3>Fresh and Healty Mixed Mayonnaise Salad</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Healty</small>
+                    </div>
+                </section>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (5).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="like simple-recipe-img" alt="">
+                    <h3>Chicken Meatballs with Cream Cheese</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Meat</small>
+                    </div>
+                </section>
+                <aside>
+                    <img src="img3/Ads.png" alt="" height="350px" width="350px">
+                </aside>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (6).png" alt="">
+                    <img src="img3/Group 852.svg" class="like simple-recipe-img" alt="">
+                    <h3>Fruity Pancake with Orange and Blueberry</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Sweet</small>
+                    </div>
+                </section>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (7).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="like simple-recipe-img" alt="">
+                    <h3>The Best Easy One Pot Chicken and Rice</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Snack</small>
+                    </div>
+                </section>
+                <section class="simple-recipe">
+                    <img class="simple-recipe-img" src="img3/Mask Group (8).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="like simple-recipe-img" alt="">
+                    <h3>The Creamiest Creamy Chicken and Bacon Pasta</h3>
+                    <div class="simple-recipe-info">
+                        <img class="simple-recipe-img" src="img3/Timer.svg" alt="">
+                        <small class="simple-recipe-info-text">30 Minutes</small>
+                        <img class="simple-recipe-img" src="img3/ForkKnife.svg" alt="">
+                        <small class="simple-recipe-info-text">Noodles</small>
+                    </div>
+                </section>
+
+
+            </section>
+            </article>
+            <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+            <article id="chef-box">
+                <div id="chef-header">
+                    <h1>Everyone can be a <br> chef in their own kitchen</h1>
+                    <p>lorem ipsum dolor sit amet, consectetuipisicing elit, sed do <br> eiusmod tempor incididunt ut labore et dolore
+                    magna
+                    aliqut enim <br> ad minim</p>
+                    <br><br>
+                    <button>Learn More</button>
+                </div>
+                <div id="chef">
+                    <img id="chef-img" src="img3/portrait-happy-male-chef-dressed-uniform 1.png" alt="">
+                
+                </div>
+                <img id="meat" src="img3/image 21.png" width="70px" height="70px" alt="">
+                <img id="lettuce" src="img3/Group 879.png" width="70px" height="70px" alt="">
+                
+            </article>
+            <br><br><br><br><br><br><br><br><br>
+            <article id="insta-box">
+                <header id="insta-header">
+                    <h1>Check out @foodieland on Instagram</h1>
+                    <p>lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore<br>
+                    magna
+                    aliqut enim ad minim</p><br><br>
+                </header>
+                <section class="posts">
+                    <img class="post" src="img3/Post.png" alt="">
+                    <img class="post" src="img3/Post (1).png" alt="">
+                    <img class="post" src="img3/Post (2).png" alt="">
+                    <img class="post" src="img3/Post (3).png" alt="">
+                </section>
+                <button id="insta-button">Visit Our Instagram<img id="insta-icon" src="img3/004-instagram (1).svg" alt="">
+                </button>
+                
+            </article>
+            <br><br><br><br><br><br>
+            <article id="suggestions">
+                <header id="suggestions-header">
+                    <h1>Try this delicious recipe <br> to make your day</h1>
+                    <p>lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor<br> incididunt ut labore et dolore
+                    magna
+                    aliqut enim ad minim</p>
+                    
+                </header><br><br><br>
+                <section id="suggestion-layout">
+                    <section class="suggestion">
+                    <img src="img3/Mask Group (9).png" alt="">
+                    <img src="img3/Group 852.svg" class="suggestion-like" alt="">
+                    <h4>Mixed Tropical Fruit Salad with Superfood Boosts</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Healthy</small>
+                    </div>
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (10).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="suggestion-like" alt="">
+                    <h4>Big and Juicy Wagyu Beef Cheesburger</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes  &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Western</small>
+                    </div>
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (11).png" alt="">
+                    <img src="img3/Group 852.svg" class="suggestion-like" alt="">
+                    <h4>Healty Japanese Fried Rice with Asparagus</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Healty</small>
+                    </div>
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (12).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="suggestion-like" alt="">
+                    <h4>Cauliflower Walnut Vegetarian Taco Meat</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Eastern</small>
+                    </div>
+                </section><section class="suggestion">
+                    <img src="img3/Mask Group (16).png" alt="">
+                    <img src="img3/Group 852.svg" class="suggestion-like" alt="">
+                    <h4>Rainbow Chicken Salad with Almond Honey Mustard Dressinge</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Healthy</small>
+                    </div>
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (15).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="suggestion-like" alt="">
+                    <h4>Barbeque Spicy Sandwiches with Chips</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Snack</small>
+                    </div>
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (14).png" alt="">
+                    <img src="img3/Group 852 (1).svg" class="suggestion-like" alt="">
+                    <h4>Firecracker Vegan Lettuce Wraps Spicy!</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Seafood</small>
+                    </div>
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (15).png" alt="">
+                    <img src="img3/Group 852.svg" class="suggestion-like" alt="">
+                    <h4>Chicken Ramen Soup with Mushroom</h4>
+                    <div class="suggestion-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small class="suggestion-info-text"> 30 Minutes &nbsp</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small class="suggestion-info-text"> Japanese</small>
+                    </div>
+                </section>
+                
+
+                </section>
+                <br><br><br><br><br><br><br>
+            </article>
+            <article class="sub">
+            <div class="sub-header">
+                <h1>Deliciousness to your inbox</h1>
+                <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor<br> incididunt ut labore
+                    et dolore
+                    magna
+                    aliqut enim ad minim</p>
+                <form id="email-wrapper" method="post" action=" https://foodieland-oq9b.onrender.com/api/subscribe">
+                    <input id="email-box" type="email" placeholder="Your email address...">
+                    <button id="subscribe-button">Subscribe</button>
+                </form>
+                <div class="salad-and-bowl">
+                    <img src="img3/kisspng-salad-salad-fresh-food-healthylife-vegetables-vegetarian-5d42e3a7cb8543 1.png"
+                        alt="">
+                    <img src="img3/Photo.png" alt="">
+                </div>
+            </div>
+        </article>
+    </main>
+    <br><br><br><br><br><br><br>
+    
+    <footer id="footer">
+        <div>
+            <div style="margin-left:50px; font-size: 18px; font-family: 'BlackFont';">
+                <i>Foodieland<span class="orange-text">.</span></i>
+            </div>
+            <ul id="footer-list">
+                <li class="list-item" onclick=recipes()>Recipes</li>
+                <li class="list-item" onclick=blogList()>Blog</li>
+                <li class="list-item" onclick=contact()>Contact</li>
+                <li class="list-item" onclick=aboutUs()>About us</li>
+            </ul>
+        </div>
+        <p class="par" style="margin-left: 50px;">Lorem ipsum dolor sit amet, consectetuipisicing elit,</p>
+        <hr>
+        <section class="footer-end">
+            <div style="visibility: hidden;"></div>
+            <p id="webflow">&copy;2020 Flowerbase.Powered by <span class="orange-text">Webflow</span></p>
+            <div id="footer-media">
+                <a class="link" href=""><img src="img3/001-facebook.svg" alt=""></a>
+                <a  class="link" href=""><img src="img3/003-twitter.svg" alt=""></a>
+                <a class="link" href=""><img src="img3/004-instagram.svg" alt=""></a>
+
+            </div>
+
+        </section>
+
+    </footer>
+
+</body>
+<script>
+    (function() {
+        const BASE_URL = 'https://foodieland-oq9b.onrender.com';
+
+        const spinner = document.getElementById('spinnerOverlay');
+        const article = document.getElementById('categories-article');
+        const categoriesContainer = document.getElementById('categories');
+        const errorBox = document.getElementById('errorBox');
+
+        // Store original buttons to restore if needed
+        const originalButtons = categoriesContainer.innerHTML;
+
+        function showError(message) {
+            errorBox.textContent = message || 'Failed to load categories. Please try again.';
+            errorBox.classList.add('show');
+            spinner.classList.remove('active');
+            article.classList.remove('active');
+        }
+
+        function hideError() {
+            errorBox.classList.remove('show');
+        }
+
+        // Fix category2 (Vegan) - align it with others
+        function fixCategoryDisplay() {
+            const category2 = document.getElementById('category2');
+            if (category2) {
+                // Remove the absolute positioning from the image
+                const img = category2.querySelector('img');
+                if (img) {
+                    img.style.position = 'static';
+                    img.style.width = '80px';
+                    img.style.height = '80px';
+                    img.style.top = 'auto';
+                    img.style.right = 'auto';
+                }
+                // Reset the span margin
+                const span = category2.querySelector('span');
+                if (span) {
+                    span.style.marginTop = '5px';
+                }
+                // Reset height and position
+                category2.style.height = '190px';
+                category2.style.marginBottom = '0';
+                category2.style.position = 'static';
+            }
+        }
+
+        async function fetchCategories() {
+            hideError();
+            spinner.classList.add('active');
+            article.classList.remove('active');
+
+            try {
+                const url = `${BASE_URL}/api/categories`;
+                const response = await fetch(url, {
+                    method: 'GET',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+
+                if (!response.ok) {
+                    let errorMsg = `Server error (${response.status})`;
+                    try {
+                        const errData = await response.json();
+                        if (errData.message) errorMsg = errData.message;
+                    } catch (_) {  }
+                    throw new Error(errorMsg);
+                }
+
+                const data = await response.json();
+
+                if (!data || !Array.isArray(data) || data.length === 0) {
+                    throw new Error('No categories found');
+                }
+
+                categoriesContainer.innerHTML = '';
+
+                data.forEach((category, index) => {
+                    const button = document.createElement('button');
+                    button.id = `category${index + 1}`;
+                    
+                    const img = document.createElement('img');
+                    img.src = category.image;
+                    img.alt = category.name || 'Category';
+                    
+                    const br1 = document.createElement('br');
+                    const br2 = document.createElement('br');
+                    const br3 = document.createElement('br');
+                    
+                    const span = document.createElement('span');
+                    span.textContent = category.name || 'Unnamed';
+                    
+                    button.appendChild(img);
+                    button.appendChild(br1);
+                    button.appendChild(br2);
+                    button.appendChild(br3);
+                    button.appendChild(span);
+                    
+                    button.addEventListener('click', function() {
+                        console.log('Category clicked:', category.name);
+                    });
+                    
+                    categoriesContainer.appendChild(button);
+                });
+
+                // Fix display for category2 (Vegan)
+                fixCategoryDisplay();
+
+                // Hide spinner, show article
+                spinner.classList.remove('active');
+                article.classList.add('active');
+
+            } catch (error) {
+                console.error('Fetch error:', error);
+                // Restore original buttons
+                categoriesContainer.innerHTML = originalButtons;
+                // Fix the original buttons display
+                fixCategoryDisplay();
+                spinner.classList.remove('active');
+                article.classList.remove('active');
+                showError(error.message || 'Failed to connect to server. Please try again later.');
+            }
+        }
+
+        // Start fetching
+        fetchCategories();
+    })();
+</script>
+</html>

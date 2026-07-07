@@ -1,0 +1,834 @@
+@font-face {
+    font-family: 'BlackFont';
+    src: url('fonts/Inter_18pt-Black.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'BoldFont';
+    src: url('fonts/Inter_18pt-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'RegularFont';
+    src: url('fonts/Inter_18pt-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'SemiBoldFont';
+    src: url('fonts/Inter_18pt-SemiBold.ttf') format('truetype');
+}
+
+body {
+    overflow-x: hidden;
+}
+
+p {
+    font-family: 'RegularFont';
+    opacity: 0.6;
+}
+
+h1 {
+    font-family: 'RegularFont';
+}
+
+h3 {
+    font-family: 'SemiBoldFont';
+}
+
+.orange-text {
+    color: orange;
+}
+
+hr {
+    opacity: 0.7;
+}
+
+.nav-item:hover {
+    cursor: pointer;
+}
+
+.list-item:hover {
+    cursor: pointer;
+}
+
+#nav {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+#nav i {
+    margin-top: 15px;
+    margin-left: 50px;
+    font-size: 18px;
+    font-family: 'BlackFont';
+}
+
+#nav-bar {
+    margin-left: 50px;
+    display: flex;
+    list-style: none;
+}
+
+.nav-item {
+    margin-right: 43px;
+    font-family: 'RegularFont';
+}
+
+#pipe {
+    color: gray;
+    width: 0px;
+    height: 40px;
+}
+
+.media {
+    margin-top: 5px;
+}
+
+.media-link {
+    margin-right: 25px;
+}
+
+#guide-header {
+    text-align: center;
+}
+
+#guide-header h1 {
+    font-size: 50px;
+}
+
+#author-info {
+    display: flex;
+}
+
+#author-info img {
+    margin-left: 490px;
+    width: 40px;
+    height: 40px;
+}
+
+#author-info b {
+    font-family: 'RegularFont';
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+#author-info hr {
+    margin-left: 50px;
+    margin-top: -3px;
+}
+
+#author-info p {
+    margin-right: 450px;
+    margin-top: 9px;
+}
+
+#guide-body {
+    text-align: center;
+}
+
+#guide-body img {
+    width: 90%;
+}
+
+#description-and-share {
+    margin-top: 100px;
+    display: flex;
+    text-align: center !important;
+    justify-content: space-between;
+}
+
+.des h2,
+.des p {
+    text-align: left;
+    line-height: 25px;
+}
+
+.des img {
+    margin-left: -70px;
+}
+
+.des {
+    font-family: 'RegularFont';
+    font-size: 13px;
+    margin-left: 150px;
+}
+
+#share {
+    margin-right: 150px;
+}
+
+#share p {
+    opacity: 1 !important;
+    font-size: 15px;
+}
+
+#facebook {
+    width: 13px !important;
+}
+
+#twitter {
+    width: 20px !important;
+}
+
+#instagram {
+    width: 20px !important;
+}
+
+.quote-box {
+    padding: 35px 30px;
+    background: linear-gradient(to right,
+            #efefef 0%,
+            white 100%);
+    border-top: 1px solid #e8e8e8;
+    border-bottom: 1px solid #e8e8e8;
+    margin-left: -50px;
+}
+
+.quote-box blockquote {
+    text-align: left;
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.8;
+    font-style: italic;
+    font-family: 'RegularFont';
+    color: #111;
+}
+
+#footer div {
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer-list {
+    display: flex;
+    list-style: none;
+}
+
+.list-item {
+    margin-right: 43px;
+    font-family: 'RegularFont';
+}
+
+footer>p {
+    margin-top: -10px;
+}
+
+.footer-end {
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer-media {
+    margin-top: 15px;
+}
+
+.link {
+    margin-right: 30px;
+}
+
+#webflow {
+    margin-left: 150px;
+}
+
+.sub {
+    position: relative;
+    background-color: rgb(222, 243, 251);
+    margin: auto;
+    border-radius: 45px;
+    width: 1000px;
+    height: 365px;
+    overflow: hidden;
+}
+
+.sub-header {
+    background: none;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.sub-header h1 {
+    font-size: 40px;
+}
+
+#email-wrapper {
+    z-index: 1;
+    position: absolute;
+    text-align: center;
+    top: 200px;
+    right: 325px;
+    border: 1px solid transparent;
+    padding-left: 10px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+#email-box {
+    border: none;
+    border: transparent;
+    height: 50px;
+    width: 355px;
+    border-top-color: gray;
+    border-bottom-color: gray;
+}
+
+#subscribe-button {
+    position: absolute;
+    right: 325px;
+    top: 3px;
+    right: 9px;
+    height: 45px;
+    width: 120px;
+    border-radius: 10px;
+    border: transparent;
+    color: white;
+    background-color: black;
+}
+
+.salad-and-bowl {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+}
+
+.salad-and-bowl img {
+    width: 300px;
+}
+
+.salad-and-bowl img:nth-child(odd) {
+    margin-top: -200px;
+}
+
+.salad-and-bowl img:nth-child(even) {
+    height: 200px;
+    margin-top: -20px;
+}
+
+#suggestions-box {
+    margin-left: 50px;
+}
+
+#suggestions-header {
+    text-align: center;
+    font-size: 30px;
+}
+
+#suggestions-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.suggestion {
+    position: relative;
+}
+
+.suggestion:hover {
+    cursor: pointer;
+}
+
+.suggestion>img:nth-child(odd) {
+    width: 240px;
+}
+
+.carousel-controls {
+    margin-right: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.carousel-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background: #ff6b35;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn:hover {
+    background: #e55a2b;
+    transform: scale(1.1);
+}
+
+.carousel-btn:active {
+    transform: scale(0.95);
+}
+
+.simple-recipe-info {
+    display: flex;
+}
+
+.simple-recipe-info small {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    font-family: 'RegularFont' !important;
+    opacity: 0.6;
+}
+
+.simple-recipe-info img {
+    width: 25px !important;
+    margin-left: 0;
+}
+
+.like {
+    position: absolute;
+    top: 10px;
+    right: 80px;
+    width: 40px;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 100;
+}
+
+.hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background: #1e1e1e;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        margin-right: 50px !important;
+    }
+
+    blockquote {
+        margin-right: 60px !important;
+    }
+
+    #pipe {
+        width: 1px !important;
+        margin-right: 0px;
+    }
+
+    #guide-header {
+        padding: 0 16px;
+    }
+
+    #guide-header h1 {
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+
+    #guide-header>p {
+        font-size: 14px;
+        padding: 0 10px;
+        line-height: 1.6;
+    }
+
+    #author-info {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin: 15px 0;
+    }
+
+    #author-info img {
+        margin-left: 0 !important;
+        width: 40px;
+        height: 40px;
+    }
+
+    #author-info b {
+        margin-left: 0 !important;
+        margin-top: 0;
+        font-size: 14px;
+    }
+
+    #author-info hr {
+        margin-left: 0 !important;
+        margin-top: 0;
+        width: 20px;
+    }
+
+    #author-info p {
+        margin-right: 0 !important;
+        margin-top: 10;
+        font-size: 14px;
+    }
+
+    #guide-body {
+        padding: 0 12px;
+        text-align: center;
+    }
+
+    #guide-body>img {
+        width: 100% !important;
+        height: auto;
+        border-radius: 16px;
+    }
+
+    #description-and-share {
+        flex-direction: column;
+        margin-top: 40px;
+        align-items: center;
+        gap: 30px;
+        padding: 0 8px;
+    }
+
+    .des {
+        margin-left: 0 !important;
+        padding: 0 10px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .des h2 {
+        font-size: 20px;
+        text-align: left !important;
+        line-height: 1.4;
+        padding-right: 5px;
+    }
+
+    .des p {
+        text-align: left !important;
+        font-size: 14px;
+        line-height: 1.8;
+        padding: 0 5px;
+    }
+
+    .des img {
+        width: 100% !important;
+        height: auto;
+        margin-left: 0 !important;
+        border-radius: 16px;
+    }
+
+    .quote-box {
+        margin-left: 0 !important;
+        padding: 25px 20px;
+        border-radius: 12px;
+        width: 100%;
+    }
+
+    .quote-box blockquote {
+        font-size: 1.4rem !important;
+        text-align: right !important;
+        line-height: 1.6;
+    }
+
+    #share {
+        margin-right: 0 !important;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        flex-wrap: wrap;
+        padding: 20px 0;
+        width: 100%;
+        border-top: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+    }
+
+    #share p {
+        font-size: 14px !important;
+        margin: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    #share img {
+        margin: 0 !important;
+        width: 24px !important;
+        height: 24px !important;
+    }
+
+    #facebook {
+        width: 24px !important;
+    }
+
+    #twitter {
+        width: 24px !important;
+    }
+
+    #instagram {
+        width: 24px !important;
+    }
+
+    #suggestions-box {
+        padding: 0 12px;
+    }
+
+    #suggestions-header h3 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    #suggestions-layout {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 25px !important;
+        padding: 0 8px;
+    }
+
+    .suggestion {
+        margin-left: -35px !important;
+        width: 100% !important;
+        max-width: 100%;
+        padding: 16px;
+        background: #f9f6f0;
+        border-radius: 20px;
+        text-align: left;
+    }
+
+    .suggestion img:first-of-type {
+        width: 100% !important;
+        height: auto;
+        border-radius: 16px;
+    }
+
+    .suggestion h4 {
+        font-size: 16px;
+        margin: 12px 0 8px;
+        line-height: 1.4;
+    }
+
+    .simple-recipe-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .simple-recipe-info img {
+        width: 18px !important;
+        height: 18px !important;
+    }
+
+    .simple-recipe-info small {
+        font-size: 13px;
+    }
+
+    .like {
+        width: 50px !important;
+        height: 50px !important;
+        margin-right: -40px;
+        margin-top: 20px;
+    }
+
+    .carousel-controls {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .carousel-btn {
+        width: 44px;
+        height: 44px;
+        font-size: 24px;
+        border-radius: 50%;
+        border: 1px solid #ddd;
+        background: white;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .carousel-btn:hover {
+        background: #c76b3c;
+        color: white;
+        border-color: #c76b3c;
+    }
+
+    .carousel-dots {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .carousel-dots span {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #ddd;
+        display: inline-block;
+        cursor: pointer;
+    }
+
+    .carousel-dots span.active {
+        background: #c76b3c;
+    }
+
+    #guide-body br,
+    #suggestions-box br {
+        display: none;
+    }
+
+    #guide-body {
+        margin-top: 20px;
+    }
+
+    #description-and-share {
+        margin-top: 30px;
+    }
+
+    .des {
+        margin-top: 0;
+    }
+
+    .des h2 {
+        margin-top: 25px;
+    }
+
+    .des h2:first-of-type {
+        margin-top: 0;
+    }
+
+    .quote-box {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .hamburger {
+        position: absolute;
+        right: 25px;
+        margin-top: 12px;
+        margin-right: 0;
+        display: flex;
+        order: 2;
+    }
+
+    #nav i {
+        order: 1;
+        margin-left: 0;
+    }
+
+    .media {
+        display: none !important;
+    }
+    hr{
+        width: 400px;
+    }
+    #nav-bar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #fff;
+        padding: 20px 0 10px;
+        gap: 14px;
+        border-top: 1px solid #eee;
+        margin-top: 12px;
+        text-align: right;
+        order: 3;
+        align-items: flex-end;
+    }
+
+    #nav-bar.active {
+        display: flex;
+    }
+    
+    .nav-item {
+        margin-right : -30px !important;
+        margin: 0;
+        padding: 8px 0;
+        width: 100%;
+        font-size: 18px;
+        text-align: right;
+        padding-right: 10px;
+        margin-right: 0;
+    }
+
+    #footer {
+        padding: 20px 16px;
+    }
+
+    #footer>div {
+        flex-direction: column;
+        align-items: right;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    #footer>div>div {
+        margin-left: 0 !important;
+        text-align: right;
+    }
+
+    #footer-list {
+        flex-direction: column;
+        align-items: right;
+        gap: 12px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .list-item {
+        margin-right: 0 !important;
+        font-size: 16px;
+        padding: 4px 0;
+    }
+
+    .par {
+        margin-left: 0 !important;
+        text-align: left;
+        margin-top: 0;
+        padding: 0 10px;
+    }
+
+    .footer-end {
+        flex-direction: column;
+        align-items: right;
+        gap: 15px;
+        margin-top: 20px;
+        margin-left: 0;
+    }
+
+    .footer-end>div:first-child {
+        display: none;
+    }
+
+    #webflow {
+        margin-left: 0 !important;
+        text-align: center;
+        font-size: 14px;
+        margin-left: 200px;
+    }
+
+    #footer-media {
+        margin-top: 0;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .link {
+        margin-right: 0 !important;
+    }
+
+    .link img {
+        width: 24px;
+        height: 24px;
+    }
+
+    #footer hr {
+        margin: 20px 0;
+        width: 680px;
+    }
+}

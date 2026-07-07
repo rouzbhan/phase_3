@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post Page</title>
+    <script src="main.js"></script>
+    <link rel="stylesheet" href="blogPostPage.css">
+    <script src="main2.js"></script>
+</head>
+
+<body>
+    <nav id="nav">
+        <i>Foodieland<span class="orange-text">.</span></i>
+         <button class="hamburger" id="hamburgerBtn" aria-label="منو">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul id="nav-bar">
+            <li class="nav-item" onclick=home()>Home</li>
+            <li class="nav-item" onclick=recipes()>Recipes</li>
+            <li class="nav-item" onclick=blogList()>Blog</li>
+            <li class="nav-item" onclick=contact()>Contact</li>
+            <li class="nav-item" onclick=aboutUs()>About us</li>
+        </ul>
+        <div class="media">
+            <a class="media-link" href=""><img src="img3/001-facebook.svg" /></a>
+            <a class="media-link" href=""><img src="img3/003-twitter.svg" /></a>
+            <a class="media-link" href=""><img src="img3/004-instagram.svg" /></a>
+        </div>
+    </nav>
+    <hr>
+    <main>
+        <article id="guide">
+            <header id="guide-header">
+                <h1>Full Guide to Becoming a Professional Chef</h1>
+                <div id="author-info">
+                    <img src="img5/Ellipse 2.png" alt="">
+                    <b>John Smith</b>
+                    <hr id="pipe">
+                    <p>15 March 20220</p>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Quis saepe numquam repellat pariatur veniam
+                    iusto nemo <br> doloribus placeat voluptatibus. Modi?</p>
+            </header>
+            <br><br><br>
+            <section id="guide-body">
+                <img src="img5/Mask Group.png" alt="">
+                <section id="description-and-share">
+                    <div class="des">
+                        <h2>how did you start out in food industry?</h2>
+                        <div class="des">
+
+
+                        </div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae quis soluta optio quae
+                            saepe, <br> blanditiis voluptatem perspiciatis tempora. Odio sequi aspernatur esse
+                            necessitatibus iste vel <br> repudiandae quasi reiciendis fugit est commodi, molestiae earum
+                            possimus recusandae dolor unde asperiores nihil.</p>
+                        <br><br><br><br>
+                        <h2>What do you like most about your job?</h2>
+
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae quis soluta optio quae
+                            saepe, <br> blanditiis voluptatem perspiciatis tempora. Odio sequi aspernatur esse
+                            necessitatibus iste vel <br> repudiandae quasi reiciendis fugit est commodi, molestiae earum
+                            possimus recusandae dolor unde asperiores nihil.</p>
+                        <br><br><br><br>
+                        <h2>Do you cook at home on your days off?</h2>
+                        <img src="img5/Rectangle 23.png" alt="">
+                        <br><br>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae quis soluta optio quae
+                            saepe, <br> blanditiis voluptatem perspiciatis tempora. Odio sequi aspernatur esse
+                            necessitatibus iste vel <br> repudiandae quasi reiciendis fugit est commodi, molestiae earum
+                            possimus recusandae dolor unde asperiores nihil.</p>
+                        <br><br><br><br>
+                        <h2>What would your advice be to young people looking to get their foot in the door?</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae quis soluta optio quae
+                            saepe, <br> blanditiis voluptatem perspiciatis tempora. Odio sequi aspernatur esse
+                            necessitatibus iste vel <br> repudiandae quasi reiciendis fugit est commodi, molestiae earum
+                            possimus recusandae dolor unde asperiores nihil.</p>
+                        <br><br><br><br>
+
+                        <div class="quote-box">
+                            <blockquote>
+                                “Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Curabitur ac ultrices odio.”
+                            </blockquote>
+                        </div>
+
+                        <br><br><br><br>
+                        <h2>What is the biggest misconception that people have about being a <br>professional  chef?</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae quis soluta optio quae
+                            saepe, <br> blanditiis voluptatem perspiciatis tempora. Odio sequi aspernatur esse
+                            necessitatibus iste vel <br> repudiandae quasi reiciendis fugit est commodi, molestiae earum
+                            possimus recusandae dolor unde asperiores nihil.</p>
+                    </div>
+
+                    <div id="share">
+                        <p>SHARE THIS ON:</p>
+                        <img id="facebook" src="img3/001-facebook.svg" alt="">
+                        <br>
+                        <br>
+                        <br>
+                        <img id="twitter" src="img3/003-twitter.svg" alt="">
+                        <br>
+                        <br>
+                        <br>
+                        <img id="instagram" src="img3/004-instagram.svg" alt="">
+                    </div>
+                </section>
+            </section>
+            <br><br><br><br>
+        </article>
+    <article class="sub">
+            <div class="sub-header">
+                <h1>Deliciousness to your inbox</h1>
+                <p>Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor<br> incididunt ut labore
+                    et dolore
+                    magna
+                    aliqut enim ad minim</p>
+                <form id="email-wrapper" action="https://foodieland-oq9b.onrender.com/api/subscribe" method="post">
+                    <input id="email-box" type="email" placeholder="Your email address...">
+                    <button id="subscribe-button">Subscribe</button>
+                </form>
+                <div class="salad-and-bowl">
+                    <img src="img3/kisspng-salad-salad-fresh-food-healthylife-vegetables-vegetarian-5d42e3a7cb8543 1.png"
+                        alt="">
+                    <img src="img3/Photo.png" alt="">
+                </div>
+            </div>
+        </article>
+        <br><br><br><br>
+        <section id="suggestions-box">
+            <header id="suggestions-header">
+                <h3>
+                    You may like this recipes too
+                </h3>
+            </header>
+            <br><br><br>
+            <section id="suggestions-layout">
+                <section class="suggestion">
+                    <img src="img3/Mask Group (9).png" alt="">
+                    <h4>Mixed Tropical Fruit Salad with <br>Superfood Boosts</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Healthy</small>
+                    </div>
+                    <img src="img3/Group 852.svg" class="like" alt="">
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (10).png" alt="">
+                    <h4>Big and Juicy Wagyu Beef <br> Cheeseburger</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Western</small>
+                    </div>
+                    <img src="img3/Group 852 (1).svg" class="like" alt="">
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (11).png" alt="">
+                    <h4>Healty Japanese Fried Rice with <br> Asparagus</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Healthy</small>
+                    </div>
+                    <img src="img3/Group 852.svg" class="like" alt="">
+                </section>
+                <section class="suggestion">
+                    <img src="img3/Mask Group (12).png" alt="">
+                    <h4>Casectioniflower Walnut Vegetarian Taco Meat</h4>
+                    <div class="simple-recipe-info">
+                        <img src="img3/Timer.svg" alt="">
+                        <small>30 Minutes</small>
+                        <img src="img3/ForkKnife.svg" alt="">
+                        <small>Eastern</small>
+                    </div>
+                    <img src="img3/Group 852 (1).svg" class="like" alt="">
+                </section>
+            </section>
+            <div class="carousel-controls">
+                <button class="carousel-btn prev-btn" id="prevBtn">‹</button>
+                <button class="carousel-btn next-btn" id="nextBtn">›</button>
+            </div>
+
+            <div class="carousel-dots" id="carouselDots"></div>
+        </section>
+    </main>
+
+    <br><br><br><br><br><br><br>
+    <footer id="footer">
+        <div>
+            <div style="margin-left:50px; font-size: 18px; font-family: 'BlackFont';">
+                <i>Foodieland<span class="orange-text">.</span></i>
+            </div>
+            <ul id="footer-list">
+                <li class="list-item" onclick=recipes()>Recipes</li>
+                <li class="list-item" onclick=blogList()>Blog</li>
+                <li class="list-item" onclick=contact()>Contact</li>
+                <li class="list-item" onclick=aboutUs()>About us</li>
+            </ul>
+        </div>
+        <p class="par" style="margin-left: 50px;">Lorem ipsum dolor sit amet, consectetuipisicing elit,</p>
+        <hr>
+        <section class="footer-end">
+            <div style="visibility: hidden;"></div>
+            <p id="webflow">&copy;2020 Flowerbase.Powered by <span class="orange-text">Webflow</span></p>
+            <div id="footer-media">
+                <a class="link" href=""><img src="img3/001-facebook.svg" alt=""></a>
+                <a class="link" href=""><img src="img3/003-twitter.svg" alt=""></a>
+                <a class="link" href=""><img src="img3/004-instagram.svg" alt=""></a>
+
+            </div>
+
+        </section>
+
+    </footer>
+</body>
+
+</html>
